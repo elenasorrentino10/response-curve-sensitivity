@@ -1,10 +1,10 @@
 # response-curve-sensitivity
 
-![status](https://img.shields.io/badge/status-work%20in%20progress-orange)
+![status: v0.1 under review](https://img.shields.io/badge/status-v0.1%20under%20review-yellow))
 ![tests](https://github.com/elenasorrentino10/response-curve-sensitivity/actions/workflows/tests.yml/badge.svg)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
-> **Work in progress.** This repository is public while it is being built, so that the automated tests can run.
+> **Status: v0.1, under review.** Code, tests and docs are complete for this version; a final review of sources and assumptions is in progress.
 
 **The problem in one line:** three saturation curves (Hill, logarithmic, exponential) can fit the same media data almost equally well and still produce different budget splits across channels.
 
