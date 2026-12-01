@@ -1,6 +1,6 @@
 # response-curve-sensitivity
 
-![status: v0.1 under review](https://img.shields.io/badge/status-v0.1%20under%20review-yellow))
+![status: v0.1 under review](https://img.shields.io/badge/status-v0.1%20under%20review-yellow)
 ![tests](https://github.com/elenasorrentino10/response-curve-sensitivity/actions/workflows/tests.yml/badge.svg)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 
